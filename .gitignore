@@ -1,0 +1,10 @@
+.env
+session_data
+node_modules
+pnpm-lock.yaml
+
+# managed by open-wa
+**.data.json
+**.node-persist**
+**_IGNORE_**
+# end managed by open-wa

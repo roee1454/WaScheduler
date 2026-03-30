@@ -1,0 +1,12 @@
+packages:
+  - apps/*
+  - packages/*
+
+onlyBuiltDependencies:
+  - '@open-wa/wa-automate'
+  - better-sqlite3
+  - electron
+  - electron-winstaller
+  - msw
+  - sqlite3
+  - unrs-resolver

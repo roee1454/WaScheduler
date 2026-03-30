@@ -4,7 +4,7 @@
 
 <!-- Add a project thumbnail/screenshot here -->
 <p align="center">
-  <img src=".github/thumbnail.png" alt="WaScheduler Screenshot" width="800" />
+  <img src="thumbnail/WaScheduler.png" alt="WaScheduler Screenshot" width="800" />
 </p>
 
 ---

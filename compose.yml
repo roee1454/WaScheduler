@@ -1,0 +1,19 @@
+services:
+  scheduler-app:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    container_name: scheduler-app
+    restart: unless-stopped
+    ports:
+      - "4000:4000"
+    volumes:
+      - ./apps/sqlite:/app/apps/sqlite
+      - ./session_data:/app/session_data
+    environment:
+      - NODE_ENV=production
+      - DATABASE_PATH=/app/apps/sqlite/database.sqlite
+      - VITE_API_URL=http://localhost:4000
+      - PORT=4000
+      - CHROME_PATH=/usr/bin/chromium
+      - PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium
